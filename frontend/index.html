@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Polling Demo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Polling demo</h1>
+
+    <form id="message-form" aria-label="Send message">
+      <input type="text" id="message-input" placeholder="Type a message" autocomplete="off">
+      <button type="submit">Send</button>
+    </form>
+
+    <div class="panels">
+    <div class="panel">
+      <h2>Short Polling</h2>
+      <p>Last checked: <span id="short-poll-status">-</span></p>
+      <ul id="short-poll-list"></ul>
+    </div>
+
+    <div class="panel">
+      <h2>Long Polling</h2>
+      <p>Last checked: <span id="long-poll-status">-</span></p>
+      <ul id="long-poll-list"></ul>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/shortPoll.js"></script>
+  <script src="js/longPoll.js"></script>
+</body>
+</html>
